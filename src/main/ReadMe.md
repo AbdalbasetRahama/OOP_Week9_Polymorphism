@@ -1,0 +1,5 @@
+1. Reference type p is useful to use it when we need to dispaly a certain method in that class but the object type when we need an override behaviour to be used.
+2. p.getAuthor() fails when there is no method called getAuthor() in Book class.
+3. Product.calculatePrice() return different price for each products because each object override the main method from Product class and then apply their own discount.
+4. @override behaviour use methods from the superclass and implement it in the subclasses so each subclass can reuse it, it helps to detect mistakes by checking in the super class for the same method and the user select which method to use.
+5. Electornics class extends the parent class and inherit the methods and override the behaviors and ProductService is creating a list in Product parent class so it is treated as a part of the parent class.  

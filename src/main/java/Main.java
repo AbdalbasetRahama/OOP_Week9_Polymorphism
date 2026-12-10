@@ -1,17 +1,15 @@
+import java.util.ArrayList;
+
 public class Main {
     public static void main(String[] args) {
-        Book book= new Book("Java Programming", 45.00, "John Smith");
-        Product product = new Book("Java Programming", 45.00, "John Smith");
+        ProductService service = new ProductService();
+        service.addProduct(new Book("Java Programming", 45.00, "John Smith"));
+        service.addProduct(new Software("Video editor", 80.00, "Annual"));
+        service.addProduct(new Product("Notebook", 10.00));
+        service.addProduct(new Electronics("Headphones", 100.00, 24));
+        service.addProduct(new Electronics("Laptops", 1300.00, 36));
 
-        System.out.println(book.toString());
-        System.out.println(product.toString());
-        System.out.println(book.getAuthor());
-
-        Product item = new Book("Java Programming", 45.00, "John Smith");
-        System.out.println(item);
-
-        item = new Software("Video Editor", 80.00, "Annual");
-        System.out.println(item);
-
+        service.dispalyproducts();
+        System.out.printf("Total: %.2f%n", service.calculateTotal());
     }
 }
