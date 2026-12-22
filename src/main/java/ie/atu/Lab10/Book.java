@@ -1,4 +1,6 @@
-public class Book extends Product {
+package ie.atu.Lab10;
+
+public class Book extends Product implements Printable {
     private String author;
 
     public Book(String name, double price, String author) {
@@ -18,5 +20,10 @@ public class Book extends Product {
     @Override
     public double calculatePrice() {
         return getPrice() * 0.90;
+    }
+
+    @Override
+    public String getDisplayText() {
+        return toString() + " Final Price: " + calculatePrice();
     }
 }
