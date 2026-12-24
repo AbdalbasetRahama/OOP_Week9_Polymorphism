@@ -11,7 +11,7 @@ public class Invoice implements Printable {
 
     @Override
     public String getDisplayText() {
-        return "Invoice: " + invoiceNumber + " Total: " + total;
+        return "Invoice: " + invoiceNumber + ", Total: " + total;
     }
 
 }

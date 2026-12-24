@@ -14,7 +14,7 @@ public class Book extends Product implements Printable {
 
     @Override
     public String toString() {
-        return super.toString() + " Author: " + author;
+        return super.toString() + ", Author: " + author;
     }
 
     @Override
@@ -24,6 +24,6 @@ public class Book extends Product implements Printable {
 
     @Override
     public String getDisplayText() {
-        return toString() + " Final Price: " + calculatePrice();
+        return toString() + ", Final Price: " + calculatePrice();
     }
 }
